@@ -57,7 +57,7 @@ In my current role at **BlueYonder**, I focus on cloud-native architecture and r
 
 ## 🏢 Work Experience
 
-### 🔹 **Enterprise Architect – BlueYonder** *(2025 – Present)*
+### 🔹 **Enterprise Architect – BlueYonder** *(Jan 2025 – Nov 2025)*
 - Leading cloud reliability for Commerce Supply Chain apps
 - Automated GCP traffic flipping using Power Automate & GitHub workflows
 
